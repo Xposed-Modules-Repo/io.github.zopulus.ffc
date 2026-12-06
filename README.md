@@ -6,4 +6,4 @@
 
 源码：https://github.com/zopulus/fcmfix-coloros17
 
-上游：https://github.com/kooritea/fcmfix
+上游：https://github.com/Artifical0/fcmfix-coloros
